@@ -1,0 +1,7 @@
+.west/
+zephyr/
+zmk/
+modules/
+bootloader/
+tools/
+build/

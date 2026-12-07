@@ -1,0 +1,2 @@
+Structural checks passed in original source package: five layers x 36 bindings; 36 matrix positions; 14 GPIO assignments preserved; YAML parsed; unique artifact names.
+Compilation and hardware behavior must be verified through Actions and physical testing.
